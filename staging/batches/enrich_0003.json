@@ -1,0 +1,254 @@
+[
+ {
+  "company_id": "aeb.com",
+  "name_en": "AEB (Asia Pacific)",
+  "website": "https://www.aeb.com",
+  "sector": "tech_software",
+  "company_type": "german_company",
+  "size_class": "unknown",
+  "country": "SG"
+ },
+ {
+  "company_id": "atomionics.com",
+  "name_en": "Atomionics",
+  "website": "https://www.atomionics.com",
+  "sector": "tech_software",
+  "company_type": "startup",
+  "size_class": "unknown",
+  "country": "SG"
+ },
+ {
+  "company_id": "blackpanda.com",
+  "name_en": "Blackpanda",
+  "website": "https://www.blackpanda.com",
+  "sector": "tech_software",
+  "company_type": "startup",
+  "size_class": "unknown",
+  "country": "SG"
+ },
+ {
+  "company_id": "braze.com",
+  "name_en": "Braze",
+  "website": "https://www.braze.com",
+  "sector": "tech_software",
+  "company_type": "mnc_asia_hub",
+  "size_class": "unknown",
+  "country": "SG"
+ },
+ {
+  "company_id": "datadoghq.com",
+  "name_en": "Datadog",
+  "website": "https://www.datadoghq.com",
+  "sector": "tech_software",
+  "company_type": "mnc_asia_hub",
+  "size_class": "unknown",
+  "country": "SG"
+ },
+ {
+  "company_id": "detack.de",
+  "name_en": "Detack",
+  "website": "https://www.detack.de",
+  "sector": "tech_software",
+  "company_type": "german_company",
+  "size_class": "unknown",
+  "country": "SG"
+ },
+ {
+  "company_id": "entropicalabs.com",
+  "name_en": "Entropica Labs",
+  "website": "https://www.entropicalabs.com",
+  "sector": "tech_software",
+  "company_type": "startup",
+  "size_class": "unknown",
+  "country": "SG"
+ },
+ {
+  "company_id": "gft.com",
+  "name_en": "GFT Technologies Singapore",
+  "website": "https://www.gft.com/sg/en",
+  "sector": "tech_software",
+  "company_type": "german_company",
+  "size_class": "unknown",
+  "country": "SG"
+ },
+ {
+  "company_id": "group8.co",
+  "name_en": "Group8",
+  "website": "https://www.group8.co",
+  "sector": "tech_software",
+  "company_type": "startup",
+  "size_class": "unknown",
+  "country": "SG"
+ },
+ {
+  "company_id": "inform-software.com",
+  "name_en": "INFORM Software (Singapore)",
+  "website": "https://www.inform-software.com",
+  "sector": "tech_software",
+  "company_type": "german_company",
+  "size_class": "unknown",
+  "country": "SG"
+ },
+ {
+  "company_id": "klaviyo.com",
+  "name_en": "Klaviyo",
+  "website": "https://www.klaviyo.com",
+  "sector": "tech_software",
+  "company_type": "mnc_asia_hub",
+  "size_class": "unknown",
+  "country": "SG"
+ },
+ {
+  "company_id": "konigle.com",
+  "name_en": "Konigle",
+  "website": "https://www.konigle.com",
+  "sector": "tech_software",
+  "company_type": "startup",
+  "size_class": "unknown",
+  "country": "SG"
+ },
+ {
+  "company_id": "logicmonitor.com",
+  "name_en": "LogicMonitor",
+  "website": "https://www.logicmonitor.com",
+  "sector": "tech_software",
+  "company_type": "mnc_asia_hub",
+  "size_class": "unknown",
+  "country": "SG"
+ },
+ {
+  "company_id": "microsec.io",
+  "name_en": "MicroSec",
+  "website": "https://www.microsec.io",
+  "sector": "tech_software",
+  "company_type": "startup",
+  "size_class": "unknown",
+  "country": "SG"
+ },
+ {
+  "company_id": "monday.com",
+  "name_en": "monday.com",
+  "website": "https://www.monday.com",
+  "sector": "tech_software",
+  "company_type": "mnc_asia_hub",
+  "size_class": "unknown",
+  "country": "SG"
+ },
+ {
+  "company_id": "optimizely.com",
+  "name_en": "Optimizely",
+  "website": "https://www.optimizely.com",
+  "sector": "tech_software",
+  "company_type": "mnc_asia_hub",
+  "size_class": "unknown",
+  "country": "SG"
+ },
+ {
+  "company_id": "patsnap.com",
+  "name_en": "Patsnap",
+  "website": "https://www.patsnap.com",
+  "sector": "tech_software",
+  "company_type": "startup",
+  "size_class": "unknown",
+  "country": "SG"
+ },
+ {
+  "company_id": "pqcee.com",
+  "name_en": "pQCee",
+  "website": "https://www.pqcee.com",
+  "sector": "tech_software",
+  "company_type": "startup",
+  "size_class": "unknown",
+  "country": "SG"
+ },
+ {
+  "company_id": "promx.net",
+  "name_en": "proMX",
+  "website": "https://www.promx.net",
+  "sector": "tech_software",
+  "company_type": "german_company",
+  "size_class": "unknown",
+  "country": "SG"
+ },
+ {
+  "company_id": "resaro.ai",
+  "name_en": "Resaro",
+  "website": "https://www.resaro.ai",
+  "sector": "tech_software",
+  "company_type": "startup",
+  "size_class": "unknown",
+  "country": "SG"
+ },
+ {
+  "company_id": "retarus.com",
+  "name_en": "Retarus (Asia)",
+  "website": "https://www.retarus.com",
+  "sector": "tech_software",
+  "company_type": "german_company",
+  "size_class": "unknown",
+  "country": "SG"
+ },
+ {
+  "company_id": "sendbird.com",
+  "name_en": "Sendbird",
+  "website": "https://sendbird.com",
+  "sector": "tech_software",
+  "company_type": "mnc_asia_hub",
+  "size_class": "unknown",
+  "country": "SG"
+ },
+ {
+  "company_id": "t-systems.com",
+  "name_en": "T-Systems Singapore",
+  "website": "https://www.t-systems.com/sg/en",
+  "sector": "tech_software",
+  "company_type": "german_company",
+  "size_class": "10000+",
+  "country": "SG"
+ },
+ {
+  "company_id": "unabiz.com",
+  "name_en": "UnaBiz",
+  "website": "https://www.unabiz.com",
+  "sector": "tech_software",
+  "company_type": "startup",
+  "size_class": "unknown",
+  "country": "SG"
+ },
+ {
+  "company_id": "videonetics.ai",
+  "name_en": "Videonetics",
+  "website": "https://www.videonetics.ai",
+  "sector": "tech_software",
+  "company_type": "mnc_asia_hub",
+  "size_class": "unknown",
+  "country": "SG"
+ },
+ {
+  "company_id": "weborion.io",
+  "name_en": "WebOrion (CloudsineAI)",
+  "website": "https://www.weborion.io",
+  "sector": "tech_software",
+  "company_type": "startup",
+  "size_class": "unknown",
+  "country": "SG"
+ },
+ {
+  "company_id": "xero.com",
+  "name_en": "Xero",
+  "website": "https://www.xero.com",
+  "sector": "tech_software",
+  "company_type": "mnc_asia_hub",
+  "size_class": "unknown",
+  "country": "SG"
+ },
+ {
+  "company_id": "you.co",
+  "name_en": "YouTrip",
+  "website": "https://www.you.co/sg/",
+  "sector": "fintech_payments",
+  "company_type": "startup",
+  "size_class": "unknown",
+  "country": "SG"
+ }
+]

@@ -1,3 +1,5 @@
 collect/SG_fintech_payments.jsonl
 collect/SG_consulting_audit_legal.jsonl
 collect/SG_tech_software.jsonl
+collect/SG_tech_software_2.jsonl
+enrich/enrich_0001.jsonl
