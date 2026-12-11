@@ -11,6 +11,7 @@ if __name__ == "__main__":
         with open(QUEUE_PATH, encoding="utf-8") as f:
             old = {r["cell"]: r for r in csv.DictReader(f)}
     rows = []
+    order = {c: i for i, c in enumerate(tax["countries"])}  # Reihenfolge wie in taxonomy.yaml
     for c, meta in tax["countries"].items():
         for s in tax["sectors"]:
             cell = f"{c}_{s}"
@@ -22,7 +23,7 @@ if __name__ == "__main__":
                 "count": prev.get("count", 0),
                 "note": prev.get("note", ""),
             })
-    rows.sort(key=lambda r: (int(r["priority"]), r["country"], r["sector"]))
+    rows.sort(key=lambda r: (int(r["priority"]), order[r["country"]], r["sector"]))
     with open(QUEUE_PATH, "w", newline="", encoding="utf-8") as f:
         w = csv.DictWriter(f, fieldnames=FIELDS)
         w.writeheader()
