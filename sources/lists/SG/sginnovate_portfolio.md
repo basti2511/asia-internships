@@ -1,19 +1,9 @@
 url: https://www.sginnovate.com/full-portfolio
 retrieved: 2026-12-11
 type: startup
-sectors: [tech_software, chemicals_pharma_medtech, energy_sustainability, semiconductors_electronics]
-estimated_companies: 100
-reachable: unreachable
-notes: Portfolio von SGInnovate (staatlich gestuetzter Deep-Tech-Investor, Pre-Seed bis Series A). Seite nur per Suche gefunden, nicht geoeffnet. Aeltere Faktenblaetter: https://www.sginnovate.com/sites/default/files/assets/sginnovate-factsheet-2019.pdf und https://www.sginnovate.com/sites/default/files/assets/SGInnovate-Factsheet-28-September-2020.pdf . Alternative URL: https://sginnovate.com/portfolio . Hinweis: Horizon Quantum Computing ist laut CB Insights Exit (Maerz 2026), Status pruefen.
+sectors: [tech_software, chemicals_pharma_medtech, energy_sustainability, semiconductors_electronics, fintech_payments]
+estimated_companies: 99
+reachable: yes
+notes: Vollstaendiges Portfolio auf einer Seite lesbar (keine Paginierung). Seite nennt keine Sektoren; die Sektor-Tags unten sind vom Abruf-Modell aus Beschreibungen abgeleitet, Sammler muss pro Firma pruefen. Viele Portfoliofirmen sind nicht in Singapur ansaessig (z. B. Ouster, Roku, Sound Cloud, Echodyne, Starship) und sind deshalb fuer SG zu pruefen. Horizon Quantum Computing laut frueherer Notiz evtl. Exit (ungeprueft).
 
-Namen aus Faktenblatt 2019 (veraltet, vor Nutzung pruefen):
-- AID:Tech
-- AIDA Technologies
-- Horizon Quantum Computing
-- Medo AI
-- Movel AI
-- NDR Medical
-- Portcast
-- Propine Capital
-- See-Mode Technologies
-- Involt
+Namen (Tag): Accelerated Materials (Materials), Ackcio (IoT), Affable (Marketing), AI Palette (Marketing), AI.Reverie (AI), AID:Tech (Fintech), Aida Technologies (Finance), Allay Therapeutics (Biotech), Amai Proteins (Foodtech), Archisen (Agrifood), Atomionics (Quantum), Autowealth (Fintech), Avant Meats (Foodtech), Ayar Labs (Photonics), Biofourmis (Healthtech), Blaize (Computing), Botmd (Healthtech), Brano Therapeutics (Biotech), Datature (AI), Dataxu (Advertising), DiMuto (Logistics), Echodyne (Sensing), Entropica (Quantum), Eureka AI (Analytics), Evie.ai (HR), Evolv Technology (Security), Excision Biotherapeutics (Biotech), EXO (Medtech), Focused Energy (Energy), Funding Societies (Fintech), Greenitio (Materials), Hertzwell (Sensing), Horizon Quantum Computing (Quantum), Humanising Autonomy (Autonomy), Hydroleap (Water), Inchfab (Semiconductors), IVS (Advertising), Juvena Therapeutics (Biotech), Kinexcs (Healthtech), Kinkayo/Cyber Intelligence House (Cybersecurity), Konigle (Analytics), Krontikare (Healthtech), Liquid Group (Fintech), Lucence (Biotech), Medoai (Medtech), Memento (Blockchain), Merkle Science (Blockchain), Metalenz (Optics), MicroSec (Cybersecurity), Mighty Jaxx (Authentication), Movel AI (Robotics), Musiio (Media), N&E Innovations (Materials), Nala Genetics (Genomics), Nanolumi (Materials), NDR (Robotics), Netbase Solutions (Analytics), NEU Battery Materials (Cleantech), Neurowyzer (Neurotech), NSC (Semiconductors), Nugit (Analytics), Ouster (Sensing), Patched (AI), Pencil (Advertising), Portcast (Logistics), pQCee (Cybersecurity), Propine (Fintech), Qritive (Medtech), Quid Inc (Analytics), Re-Vivo (Biotech), Replay Bio (Biotech), Resync (Energy), Right-Hand Cybersecurity (Cybersecurity), Roku (Media), Secondmind (AI), See Mode (Medtech), Seeqc (Quantum), Sense Photonics (Sensing), SensorFlow (Energy), Sentons (Sensing), Seppure (Chemicals), SIMTRUM (Photonics), SixSense (Semiconductors), Sound Cloud (Media), SpeQtral (Quantum), StakeWith.Us (Blockchain), Starship Technologies (Robotics), Structo (Manufacturing), SunGreenH2 (Energy), Syenta (Semiconductors), Tabsquare (Foodtech), TeamSolve (AI), Transcelestial (Space), Tricog (Healthtech), Unabiz (IoT), UNL (Geospatial), Unnatural Products (Pharma), US2 Ai (Medtech), VRcollab (VR), WEB Biotechnology (Medtech), Whitecoat (Healthtech), Xenolis (Biotech), Zero Error Systems (Space)

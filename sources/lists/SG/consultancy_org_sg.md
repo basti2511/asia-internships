@@ -2,11 +2,10 @@ url: https://www.consultancy.org/firms/singapore
 retrieved: 2026-12-11
 type: ranking
 sectors: [consulting_audit_legal]
-estimated_companies: 150
-reachable: unreachable
-notes: Verzeichnis Beratungsfirmen Singapur (Unterseite Strategie: https://www.consultancy.org/firms/singapore/strategy). Nicht geoeffnet (nur Suchtreffer). Ergaenzend (nur Suchtreffer, nicht geoeffnet): Clutch https://clutch.co/sg/consulting (ca. 186 Firmen, Seiten ?page=2..4), The Manifest https://themanifest.com/sg/business-consulting/firms (review-basiert), Built In https://builtin.com/articles/consulting-companies-singapore , Umbrex https://umbrex.com/locations/asia/singapore/ , ensun https://ensun.io/search/management-consulting/singapore (60 Firmen). Clutch/Manifest sind bezahlt/review-getrieben, geringere Qualitaet. Fuer Wirtschaftspruefung: ISCA-/ACRA-Register und SBF-Mitglieder wurden nicht gefunden. Big-4-Singapur-Praesenz in Suchtreffern bestaetigt fuer Deloitte, KPMG, PwC; EY nicht belegt in dieser Session.
+estimated_companies: 25
+reachable: yes
+notes: Seite ist erreichbar, zeigt aber nur Partner-Firmen in drei Stufen (Global/Regional/Local Partners), keine Paginierung, keine Gesamtzahl; Filter (Land, Funktionsbereich, Branche) sind Menues. Bei zwei Abrufen unterschiedlich lange Ausgabe (Hauptseite 21 Namen, /strategy 11 Namen); Hauptseite gilt. Keine Big-4 oder Wirtschaftspruefer in dieser Liste. Clutch/Manifest/Built In nicht geoeffnet.
 
-Aus Suchtreffern genannt:
-- Deloitte Singapore
-- KPMG Singapore
-- PwC Singapore
+Global Partners: Analysys Mason, dss+, EFESO Management Consultants, GEP, HKA, L.E.K. Consulting, Nextcontinent, Oliver Wyman, P&C Global, Rimkus, Sia, Simon-Kucher, SKIM
+Regional Partners: Argon & Co, BBGC, Lancia Consult, TGP International
+Local Partners: ArcBlue, ASCELA, Corporate Directions, Stratence Partners

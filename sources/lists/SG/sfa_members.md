@@ -1,7 +1,9 @@
-url: https://membership.singaporefintech.org
+url: https://directory.singaporefintech.org/
 retrieved: 2026-12-11
 type: association
 sectors: [fintech_payments, banking_insurance_am, tech_software, consulting_audit_legal]
-estimated_companies: 700
-reachable: unreachable
-notes: Singapore FinTech Association (SFA), Mitgliederverzeichnis mit Einzelprofilen pro Firma (URL-Muster https://membership.singaporefintech.org/company/<ID>). Laut Selbstbeschreibung ueber 700 Mitglieder (Start-ups bis Grossbanken). Host in der Session nicht aufloesbar, Verzeichnis nicht geoeffnet; Paginierung unbekannt. Mitgliedsstatus kann abgelaufen sein (Profil zeigt Status), daher pro Profil pruefen. Info-Seite: https://singaporefintech.org/who-we-are . Zusaetzlich: Aussteller/Partner der Singapore FinTech Festival: https://fintechfestival.sg/partners (nur per Suche gefunden).
+estimated_companies: 600
+reachable: yes
+notes: Urspruengliche URL https://membership.singaporefintech.org leitet (302) auf https://directory.singaporefintech.org/ um; diese Seite ist aber nur eine Ankuendigung des "SFA FinTech Registry" ohne Firmenliste (kein Namen, keine Pagination sichtbar). Selbstangabe SFA: "over 600+ members" (https://singaporefintech.org/who-we-are). Die Registry selbst (Link "Visit FinTech Registry") und https://singaporefintech.org/member-2-member-directory/ wurden NICHT geoeffnet -> Mitgliederliste bisher nicht gelesen. Status "teilweise erreichbar": Verzeichnis-Inhalt offen.
+
+Auf who-we-are als Executive Committee 2025-2027 genannt (Mitgliedschaft nicht ausdruecklich belegt): Finmo, Lighthouse Canton (Keenai), Fintonia Group, Width, Allen & Gledhill, InvestaX, Stripe, TOTM Technologies, UOB, HSBC, PwC Singapore. Strategic Advisory Council: UOB, EDB, Temasek, Enterprise Singapore.
