@@ -6,3 +6,5 @@ enrich/enrich_0001.jsonl
 enrich/enrich_0002.jsonl
 enrich/enrich_0001b.jsonl
 enrich/enrich_0003.jsonl
+collect/SG_consulting_strategy.jsonl
+enrich/enrich_0004.jsonl

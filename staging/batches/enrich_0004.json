@@ -1,0 +1,92 @@
+[
+ {
+  "company_id": "argonandco.com",
+  "name_en": "Argon & Co",
+  "website": "https://www.argonandco.com",
+  "sector": "consulting_audit_legal",
+  "company_type": "mnc_asia_hub",
+  "size_class": "unknown",
+  "country": "SG"
+ },
+ {
+  "company_id": "asiamarketentry.com",
+  "name_en": "Asia Market Entry",
+  "website": "https://www.asiamarketentry.com",
+  "sector": "consulting_audit_legal",
+  "company_type": "startup",
+  "size_class": "unknown",
+  "country": "SG"
+ },
+ {
+  "company_id": "dalberg.com",
+  "name_en": "Dalberg",
+  "website": "https://dalberg.com",
+  "sector": "consulting_audit_legal",
+  "company_type": "mnc_asia_hub",
+  "size_class": "unknown",
+  "country": "SG"
+ },
+ {
+  "company_id": "efeso.com",
+  "name_en": "EFESO Management Consultants",
+  "website": "https://www.efeso.com",
+  "sector": "consulting_audit_legal",
+  "company_type": "mnc_asia_hub",
+  "size_class": "unknown",
+  "country": "SG"
+ },
+ {
+  "company_id": "kearney.com",
+  "name_en": "Kearney",
+  "website": "https://www.kearney.com",
+  "sector": "consulting_audit_legal",
+  "company_type": "mnc_asia_hub",
+  "size_class": "unknown",
+  "country": "SG"
+ },
+ {
+  "company_id": "lek.com",
+  "name_en": "L.E.K. Consulting",
+  "website": "https://www.lek.com",
+  "sector": "consulting_audit_legal",
+  "company_type": "mnc_asia_hub",
+  "size_class": "unknown",
+  "country": "SG"
+ },
+ {
+  "company_id": "sia-partners.com",
+  "name_en": "Sia",
+  "website": "https://www.sia-partners.com",
+  "sector": "consulting_audit_legal",
+  "company_type": "mnc_asia_hub",
+  "size_class": "unknown",
+  "country": "SG"
+ },
+ {
+  "company_id": "simon-kucher.com",
+  "name_en": "Simon-Kucher",
+  "website": "https://www.simon-kucher.com",
+  "sector": "consulting_audit_legal",
+  "company_type": "mnc_asia_hub",
+  "size_class": "unknown",
+  "country": "SG"
+ },
+ {
+  "company_id": "stratence.partners",
+  "name_en": "Stratence Partners",
+  "website": "https://www.stratence.partners",
+  "sector": "consulting_audit_legal",
+  "company_type": "mnc_asia_hub",
+  "size_class": "unknown",
+  "country": "SG"
+ },
+ {
+  "company_id": "ycp.com",
+  "name_en": "YCP",
+  "website": "https://www.ycp.com",
+  "sector": "consulting_audit_legal",
+  "company_type": "local_corporate",
+  "size_class": "unknown",
+  "country": "SG"
+ }
+]
