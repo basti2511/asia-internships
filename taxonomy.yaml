@@ -1,0 +1,39 @@
+# Feste Taxonomie. Nach dem Pilot nicht mehr ändern.
+min_per_cell: 25
+
+# priority = Tier: 1 zuerst, dann 2, dann 3. Nur Süd-, Südost- und Ostasien.
+countries:
+  SG: {name: Singapur, priority: 1, cities: [Singapur]}
+  CN: {name: China (Festland), priority: 1, cities: [Shanghai, Peking, Shenzhen, Guangzhou, Suzhou]}
+  HK: {name: Hongkong, priority: 1, cities: [Hongkong]}
+  MY: {name: Malaysia, priority: 2, cities: [Kuala Lumpur, Penang, Johor Bahru]}
+  TH: {name: Thailand, priority: 2, cities: [Bangkok, Chonburi]}
+  JP: {name: Japan, priority: 2, cities: [Tokio, Osaka, Nagoya, Fukuoka]}
+  KR: {name: Südkorea, priority: 2, cities: [Seoul, Busan, Pangyo]}
+  TW: {name: Taiwan, priority: 2, cities: [Taipeh, Hsinchu, Taichung]}
+  VN: {name: Vietnam, priority: 2, cities: [Ho-Chi-Minh-Stadt, Hanoi, Da Nang]}
+  ID: {name: Indonesien, priority: 3, cities: [Jakarta, Surabaya]}
+  PH: {name: Philippinen, priority: 3, cities: [Manila, Cebu]}
+  IN: {name: Indien, priority: 3, cities: [Bengaluru, Mumbai, Delhi NCR, Pune, Hyderabad]}
+
+sectors:
+  tech_software: Technologie und Software (SaaS, Cloud, KI, Cybersecurity)
+  semiconductors_electronics: Halbleiter und Elektronik
+  automotive_mobility: Automobil und Mobilität
+  machinery_automation: Maschinenbau und Industrieautomation
+  chemicals_pharma_medtech: Chemie, Pharma und Medizintechnik
+  energy_sustainability: Energie und Nachhaltigkeit
+  banking_insurance_am: Banken, Versicherungen, Asset Management
+  fintech_payments: Fintech und Payments
+  consulting_audit_legal: Unternehmensberatung, Wirtschaftsprüfung, Recht
+  consumer_retail: Konsumgüter und Einzelhandel
+  ecommerce_platforms: E-Commerce und Plattformen
+  logistics_shipping_aviation: Logistik, Schifffahrt, Luftfahrt
+  media_marketing_gaming: Medien, Marketing, Gaming
+  real_estate_construction: Immobilien und Bau
+  institutions: Institutionen (Kammern, Stiftungen, Entwicklungsorganisationen, Botschaften)
+
+company_types: [local_corporate, mnc_asia_hub, german_company, startup, institution]
+size_classes: ["1-49", "50-249", "250-999", "1000-9999", "10000+", unknown]
+confidence: [high, medium, low]
+yes_no_unknown: ["yes", "no", "unknown"]
