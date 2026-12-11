@@ -1,0 +1,272 @@
+[
+ {
+  "company_id": "allenandgledhill.com",
+  "name_en": "Allen & Gledhill",
+  "website": "https://www.allenandgledhill.com",
+  "sector": "consulting_audit_legal",
+  "company_type": "local_corporate",
+  "size_class": "unknown",
+  "country": "SG"
+ },
+ {
+  "company_id": "bain.com",
+  "name_en": "Bain & Company",
+  "website": "https://www.bain.com",
+  "sector": "consulting_audit_legal",
+  "company_type": "mnc_asia_hub",
+  "size_class": "unknown",
+  "country": "SG"
+ },
+ {
+  "company_id": "bakertilly.sg",
+  "name_en": "Baker Tilly Singapore",
+  "website": "https://www.bakertilly.sg/",
+  "sector": "consulting_audit_legal",
+  "company_type": "local_corporate",
+  "size_class": "unknown",
+  "country": "SG"
+ },
+ {
+  "company_id": "bcg.com",
+  "name_en": "Boston Consulting Group",
+  "website": "https://www.bcg.com",
+  "sector": "consulting_audit_legal",
+  "company_type": "mnc_asia_hub",
+  "size_class": "unknown",
+  "country": "SG"
+ },
+ {
+  "company_id": "bdo.com.sg",
+  "name_en": "BDO Singapore",
+  "website": "https://www.bdo.com.sg",
+  "sector": "consulting_audit_legal",
+  "company_type": "mnc_asia_hub",
+  "size_class": "unknown",
+  "country": "SG"
+ },
+ {
+  "company_id": "cms.law",
+  "name_en": "CMS Singapore",
+  "website": "https://cms.law",
+  "sector": "consulting_audit_legal",
+  "company_type": "mnc_asia_hub",
+  "size_class": "unknown",
+  "country": "SG"
+ },
+ {
+  "company_id": "deloitte.com",
+  "name_en": "Deloitte Singapore",
+  "website": "https://www.deloitte.com/sg",
+  "sector": "consulting_audit_legal",
+  "company_type": "mnc_asia_hub",
+  "size_class": "unknown",
+  "country": "SG"
+ },
+ {
+  "company_id": "drewnapier.com",
+  "name_en": "Drew & Napier",
+  "website": "https://www.drewnapier.com",
+  "sector": "consulting_audit_legal",
+  "company_type": "local_corporate",
+  "size_class": "unknown",
+  "country": "SG"
+ },
+ {
+  "company_id": "duanemorris.com",
+  "name_en": "Duane Morris & Selvam",
+  "website": "https://www.duanemorris.com",
+  "sector": "consulting_audit_legal",
+  "company_type": "mnc_asia_hub",
+  "size_class": "unknown",
+  "country": "SG"
+ },
+ {
+  "company_id": "ey.com",
+  "name_en": "EY Singapore",
+  "website": "https://www.ey.com/en_sg",
+  "sector": "consulting_audit_legal",
+  "company_type": "mnc_asia_hub",
+  "size_class": "unknown",
+  "country": "SG"
+ },
+ {
+  "company_id": "forvismazars.com",
+  "name_en": "Forvis Mazars Singapore",
+  "website": "https://www.forvismazars.com/sg/en",
+  "sector": "consulting_audit_legal",
+  "company_type": "mnc_asia_hub",
+  "size_class": "250-999",
+  "country": "SG"
+ },
+ {
+  "company_id": "gibsondunn.com",
+  "name_en": "Gibson Dunn",
+  "website": "https://www.gibsondunn.com",
+  "sector": "consulting_audit_legal",
+  "company_type": "mnc_asia_hub",
+  "size_class": "unknown",
+  "country": "SG"
+ },
+ {
+  "company_id": "grantthornton.global",
+  "name_en": "Grant Thornton Singapore",
+  "website": "https://www.grantthornton.sg",
+  "sector": "consulting_audit_legal",
+  "company_type": "mnc_asia_hub",
+  "size_class": "250-999",
+  "country": "SG"
+ },
+ {
+  "company_id": "hlc.com",
+  "name_en": "Hogan Lovells Cadwalader",
+  "website": "https://www.hlc.com",
+  "sector": "consulting_audit_legal",
+  "company_type": "mnc_asia_hub",
+  "size_class": "unknown",
+  "country": "SG"
+ },
+ {
+  "company_id": "klgates.com",
+  "name_en": "K&L Gates Straits Law",
+  "website": "https://www.klgates.com",
+  "sector": "consulting_audit_legal",
+  "company_type": "mnc_asia_hub",
+  "size_class": "unknown",
+  "country": "SG"
+ },
+ {
+  "company_id": "kpmg.com",
+  "name_en": "KPMG Singapore",
+  "website": "https://kpmg.com/sg",
+  "sector": "consulting_audit_legal",
+  "company_type": "mnc_asia_hub",
+  "size_class": "unknown",
+  "country": "SG"
+ },
+ {
+  "company_id": "kslaw.com",
+  "name_en": "King & Spalding",
+  "website": "https://www.kslaw.com",
+  "sector": "consulting_audit_legal",
+  "company_type": "mnc_asia_hub",
+  "size_class": "unknown",
+  "country": "SG"
+ },
+ {
+  "company_id": "lw.com",
+  "name_en": "Latham & Watkins",
+  "website": "https://www.lw.com",
+  "sector": "consulting_audit_legal",
+  "company_type": "mnc_asia_hub",
+  "size_class": "unknown",
+  "country": "SG"
+ },
+ {
+  "company_id": "mayerbrown.com",
+  "name_en": "Mayer Brown",
+  "website": "https://www.mayerbrown.com",
+  "sector": "consulting_audit_legal",
+  "company_type": "mnc_asia_hub",
+  "size_class": "unknown",
+  "country": "SG"
+ },
+ {
+  "company_id": "milbank.com",
+  "name_en": "Milbank",
+  "website": "https://www.milbank.com",
+  "sector": "consulting_audit_legal",
+  "company_type": "mnc_asia_hub",
+  "size_class": "unknown",
+  "country": "SG"
+ },
+ {
+  "company_id": "morganlewis.com",
+  "name_en": "Morgan Lewis",
+  "website": "https://www.morganlewis.com",
+  "sector": "consulting_audit_legal",
+  "company_type": "mnc_asia_hub",
+  "size_class": "unknown",
+  "country": "SG"
+ },
+ {
+  "company_id": "nortonrosefulbright.com",
+  "name_en": "Norton Rose Fulbright",
+  "website": "https://www.nortonrosefulbright.com",
+  "sector": "consulting_audit_legal",
+  "company_type": "mnc_asia_hub",
+  "size_class": "unknown",
+  "country": "SG"
+ },
+ {
+  "company_id": "reedsmith.com",
+  "name_en": "Reed Smith",
+  "website": "https://www.reedsmith.com",
+  "sector": "consulting_audit_legal",
+  "company_type": "mnc_asia_hub",
+  "size_class": "unknown",
+  "country": "SG"
+ },
+ {
+  "company_id": "rolandberger.com",
+  "name_en": "Roland Berger",
+  "website": "https://www.rolandberger.com",
+  "sector": "consulting_audit_legal",
+  "company_type": "german_company",
+  "size_class": "unknown",
+  "country": "SG"
+ },
+ {
+  "company_id": "rsm.global",
+  "name_en": "RSM Singapore",
+  "website": "https://www.rsm.global/singapore/",
+  "sector": "consulting_audit_legal",
+  "company_type": "mnc_asia_hub",
+  "size_class": "unknown",
+  "country": "SG"
+ },
+ {
+  "company_id": "shlegal.com",
+  "name_en": "Stephenson Harwood",
+  "website": "https://www.shlegal.com",
+  "sector": "consulting_audit_legal",
+  "company_type": "mnc_asia_hub",
+  "size_class": "unknown",
+  "country": "SG"
+ },
+ {
+  "company_id": "simmons-simmons.com",
+  "name_en": "Simmons & Simmons",
+  "website": "https://www.simmons-simmons.com",
+  "sector": "consulting_audit_legal",
+  "company_type": "mnc_asia_hub",
+  "size_class": "unknown",
+  "country": "SG"
+ },
+ {
+  "company_id": "2c2p.com",
+  "name_en": "2C2P",
+  "website": "https://www.2c2p.com",
+  "sector": "fintech_payments",
+  "company_type": "startup",
+  "size_class": "unknown",
+  "country": "SG"
+ },
+ {
+  "company_id": "adyen.com",
+  "name_en": "Adyen",
+  "website": "https://www.adyen.com",
+  "sector": "fintech_payments",
+  "company_type": "mnc_asia_hub",
+  "size_class": "unknown",
+  "country": "SG"
+ },
+ {
+  "company_id": "airwallex.com",
+  "name_en": "Airwallex",
+  "website": "https://www.airwallex.com",
+  "sector": "fintech_payments",
+  "company_type": "startup",
+  "size_class": "1000-9999",
+  "country": "SG"
+ }
+]
