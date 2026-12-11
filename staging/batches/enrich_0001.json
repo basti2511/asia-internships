@@ -1,0 +1,263 @@
+[
+ {
+  "company_id": "2c2p.com",
+  "name_en": "2C2P",
+  "website": "https://www.2c2p.com",
+  "sector": "fintech_payments",
+  "company_type": "startup",
+  "size_class": "unknown",
+  "country": "SG"
+ },
+ {
+  "company_id": "adyen.com",
+  "name_en": "Adyen",
+  "website": "https://www.adyen.com",
+  "sector": "fintech_payments",
+  "company_type": "mnc_asia_hub",
+  "size_class": "unknown",
+  "country": "SG"
+ },
+ {
+  "company_id": "airwallex.com",
+  "name_en": "Airwallex",
+  "website": "https://www.airwallex.com",
+  "sector": "fintech_payments",
+  "company_type": "startup",
+  "size_class": "1000-9999",
+  "country": "SG"
+ },
+ {
+  "company_id": "alldebit.com",
+  "name_en": "AllDebit",
+  "website": "https://alldebit.com",
+  "sector": "fintech_payments",
+  "company_type": "startup",
+  "size_class": "unknown",
+  "country": "SG"
+ },
+ {
+  "company_id": "aspireapp.com",
+  "name_en": "Aspire",
+  "website": "https://aspireapp.com",
+  "sector": "fintech_payments",
+  "company_type": "startup",
+  "size_class": "unknown",
+  "country": "SG"
+ },
+ {
+  "company_id": "circle.com",
+  "name_en": "Circle",
+  "website": "https://www.circle.com",
+  "sector": "fintech_payments",
+  "company_type": "mnc_asia_hub",
+  "size_class": "unknown",
+  "country": "SG"
+ },
+ {
+  "company_id": "codapayments.com",
+  "name_en": "Coda Payments",
+  "website": "https://www.codapayments.com",
+  "sector": "fintech_payments",
+  "company_type": "startup",
+  "size_class": "unknown",
+  "country": "SG"
+ },
+ {
+  "company_id": "coinbase.com",
+  "name_en": "Coinbase",
+  "website": "https://www.coinbase.com/",
+  "sector": "fintech_payments",
+  "company_type": "mnc_asia_hub",
+  "size_class": "unknown",
+  "country": "SG"
+ },
+ {
+  "company_id": "coinhako.com",
+  "name_en": "Coinhako",
+  "website": "https://www.coinhako.com",
+  "sector": "fintech_payments",
+  "company_type": "startup",
+  "size_class": "unknown",
+  "country": "SG"
+ },
+ {
+  "company_id": "crypto.com",
+  "name_en": "Crypto.com",
+  "website": "https://crypto.com",
+  "sector": "fintech_payments",
+  "company_type": "startup",
+  "size_class": "unknown",
+  "country": "SG"
+ },
+ {
+  "company_id": "flywire.com",
+  "name_en": "Flywire",
+  "website": "https://www.flywire.com",
+  "sector": "fintech_payments",
+  "company_type": "mnc_asia_hub",
+  "size_class": "unknown",
+  "country": "SG"
+ },
+ {
+  "company_id": "grab.com",
+  "name_en": "Grab Financial Group",
+  "website": "https://www.grab.com/sg/grab-financial-group",
+  "sector": "fintech_payments",
+  "company_type": "local_corporate",
+  "size_class": "50-249",
+  "country": "SG"
+ },
+ {
+  "company_id": "hitpayapp.com",
+  "name_en": "HitPay",
+  "website": "https://www.hitpayapp.com/",
+  "sector": "fintech_payments",
+  "company_type": "startup",
+  "size_class": "unknown",
+  "country": "SG"
+ },
+ {
+  "company_id": "liquidpay.com",
+  "name_en": "LiquidPay",
+  "website": "https://www.liquidpay.com/",
+  "sector": "fintech_payments",
+  "company_type": "startup",
+  "size_class": "unknown",
+  "country": "SG"
+ },
+ {
+  "company_id": "m-daq.com",
+  "name_en": "M-DAQ",
+  "website": "https://www.m-daq.com",
+  "sector": "fintech_payments",
+  "company_type": "startup",
+  "size_class": "unknown",
+  "country": "SG"
+ },
+ {
+  "company_id": "mastercard.com",
+  "name_en": "Mastercard",
+  "website": "https://www.mastercard.com",
+  "sector": "fintech_payments",
+  "company_type": "mnc_asia_hub",
+  "size_class": "10000+",
+  "country": "SG"
+ },
+ {
+  "company_id": "matrixport.com",
+  "name_en": "Matrixport",
+  "website": "https://www.matrixport.com",
+  "sector": "fintech_payments",
+  "company_type": "startup",
+  "size_class": "250-999",
+  "country": "SG"
+ },
+ {
+  "company_id": "modifi.com",
+  "name_en": "MODIFI",
+  "website": "https://www.modifi.com",
+  "sector": "fintech_payments",
+  "company_type": "mnc_asia_hub",
+  "size_class": "unknown",
+  "country": "SG"
+ },
+ {
+  "company_id": "nium.com",
+  "name_en": "Nium",
+  "website": "https://www.nium.com",
+  "sector": "fintech_payments",
+  "company_type": "startup",
+  "size_class": "unknown",
+  "country": "SG"
+ },
+ {
+  "company_id": "novustech.com.sg",
+  "name_en": "Novus Technologies",
+  "website": "https://novustech.com.sg",
+  "sector": "fintech_payments",
+  "company_type": "local_corporate",
+  "size_class": "unknown",
+  "country": "SG"
+ },
+ {
+  "company_id": "okx.com",
+  "name_en": "OKX",
+  "website": "https://www.okx.com",
+  "sector": "fintech_payments",
+  "company_type": "startup",
+  "size_class": "unknown",
+  "country": "SG"
+ },
+ {
+  "company_id": "oxpayfinancial.com",
+  "name_en": "OxPay Financial",
+  "website": "https://oxpayfinancial.com",
+  "sector": "fintech_payments",
+  "company_type": "startup",
+  "size_class": "unknown",
+  "country": "SG"
+ },
+ {
+  "company_id": "paypal.com",
+  "name_en": "PayPal",
+  "website": "https://www.paypal.com/sg/home",
+  "sector": "fintech_payments",
+  "company_type": "mnc_asia_hub",
+  "size_class": "unknown",
+  "country": "SG"
+ },
+ {
+  "company_id": "reddotpayment.com",
+  "name_en": "Red Dot Payment",
+  "website": "https://www.reddotpayment.com/",
+  "sector": "fintech_payments",
+  "company_type": "startup",
+  "size_class": "unknown",
+  "country": "SG"
+ },
+ {
+  "company_id": "thunes.com",
+  "name_en": "Thunes",
+  "website": "https://www.thunes.com",
+  "sector": "fintech_payments",
+  "company_type": "startup",
+  "size_class": "unknown",
+  "country": "SG"
+ },
+ {
+  "company_id": "traxx.asia",
+  "name_en": "TRAXX Payments",
+  "website": "https://www.traxx.asia",
+  "sector": "fintech_payments",
+  "company_type": "startup",
+  "size_class": "unknown",
+  "country": "SG"
+ },
+ {
+  "company_id": "uqpay.com",
+  "name_en": "UQPAY",
+  "website": "https://www.uqpay.com",
+  "sector": "fintech_payments",
+  "company_type": "startup",
+  "size_class": "unknown",
+  "country": "SG"
+ },
+ {
+  "company_id": "validus.sg",
+  "name_en": "Validus",
+  "website": "https://validus.sg",
+  "sector": "fintech_payments",
+  "company_type": "startup",
+  "size_class": "unknown",
+  "country": "SG"
+ },
+ {
+  "company_id": "wise.com",
+  "name_en": "Wise",
+  "website": "https://wise.com",
+  "sector": "fintech_payments",
+  "company_type": "mnc_asia_hub",
+  "size_class": "unknown",
+  "country": "SG"
+ }
+]
